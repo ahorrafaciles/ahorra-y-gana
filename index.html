@@ -194,7 +194,7 @@ section{margin-top:30px}
 .sec-head h2{font-size:22px}
 .cards{gap:10px}
 .card{border:1px solid var(--line);border-radius:18px;padding:15px;box-shadow:var(--shadow)}
-.avatar{width:44px;height:44px;border-radius:13px;border:0;font-size:18px}
+.avatar{width:44px;height:44px;border-radius:13px;border:0;font-size:18px;box-shadow:inset 0 -3px 0 rgba(0,0,0,.18),0 4px 10px rgba(20,35,27,.12)}
 .card h3{font-size:16.5px}
 .badge{background:#eef7f1;color:var(--green-d)}
 .reward{font-size:15px}
@@ -234,7 +234,8 @@ section{margin-top:30px}
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.9 4.4 18.8 19c-.2 1-.8 1.2-1.7.8l-4.6-3.4-2.2 2.1c-.3.3-.5.5-1 .5l.4-4.7L18 6.7c.4-.3-.1-.5-.6-.2L6.9 13.1 2.4 11.7c-1-.3-1-1 .2-1.4l17.6-6.8c.8-.3 1.5.2 1.7.9Z"/></svg>
       @ahorrafaciles
     </a>
-    <div class="total"><span>Puedes ganar hasta</span><strong>2.899 €</strong><small>en 26 campañas activas · Ria pausada · extra por Bizum incluido donde aplica</small></div>
+    <div class="total"><span>Puedes ganar hasta</span><strong>2.899 €</strong><small>en 26 campañas activas · Ria pausada y fuera del total · máximo teórico, no garantizado</small></div>
+    <button type="button" class="copybtn" id="share" style="margin-top:14px">📋 Copiar enlace de esta página</button>
     <p class="disclosure">Son <strong>enlaces de invitación</strong>: si te registras con ellos, yo también gano recompensa. El extra te lo envío por Bizum cuando se me acredita la mía.</p>
   </header>
 
@@ -249,6 +250,8 @@ section{margin-top:30px}
       <button type="button" data-filter="apps" aria-pressed="false">Apps y dinero</button>
       <button type="button" data-filter="cripto" aria-pressed="false">Cripto e inversión</button>
       <button type="button" data-filter="extra" aria-pressed="false">Con extra Bizum</button>
+      <button type="button" data-filter="soon" aria-pressed="false">⏳ Caducan pronto</button>
+      <button type="button" data-filter="direct" aria-pressed="false">Código/enlace directo</button>
     </div>
   </div>
 
@@ -270,7 +273,7 @@ section{margin-top:30px}
         <a class="cta private" href="https://x.com/AhorraFacilES" target="_blank" rel="noopener">Pedir código por X</a><a class="cta private" href="https://t.me/ahorrafaciladmin" target="_blank" rel="noopener">Pedir código por Telegram</a>
       </article>
 
-      <article class="card" data-cat="bancos" data-extra="1" data-name="abanca banco nomina">
+      <article class="card" data-cat="bancos" data-extra="1" data-name="abanca banco nomina" data-expiry="2027-01-31">
         <div class="card-top">
           <div class="avatar" style="background:#00549f" aria-hidden="true">A</div>
           <div><h3>ABANCA</h3><div class="badges"><span class="badge">Código por privado</span><span class="badge">Hasta 31/01/2027</span></div></div>
@@ -281,7 +284,7 @@ section{margin-top:30px}
         <a class="cta private" href="https://x.com/AhorraFacilES" target="_blank" rel="noopener">Pedir código por X</a><a class="cta private" href="https://t.me/ahorrafaciladmin" target="_blank" rel="noopener">Pedir código por Telegram</a>
       </article>
 
-      <article class="card" data-cat="bancos" data-extra="1" data-name="unicaja banco nomina">
+      <article class="card" data-cat="bancos" data-extra="1" data-name="unicaja banco nomina" data-expiry="2027-01-31">
         <div class="card-top">
           <div class="avatar" style="background:#007a33" aria-hidden="true">U</div>
           <div><h3>Unicaja</h3><div class="badges"><span class="badge">Código por privado</span><span class="badge">Hasta 31/01/2027</span></div></div>
@@ -292,7 +295,7 @@ section{margin-top:30px}
         <a class="cta private" href="https://x.com/AhorraFacilES" target="_blank" rel="noopener">Pedir código por X</a><a class="cta private" href="https://t.me/ahorrafaciladmin" target="_blank" rel="noopener">Pedir código por Telegram</a>
       </article>
 
-      <article class="card" data-cat="bancos" data-extra="1" data-name="openbank banco">
+      <article class="card" data-cat="bancos" data-extra="1" data-name="openbank banco" data-expiry="2027-01-15">
         <div class="card-top">
           <div class="avatar" style="background:#e30613" aria-hidden="true">O</div>
           <div><h3>Openbank</h3><div class="badges"><span class="badge">Código por privado</span><span class="badge">Hasta 15/01/2027</span></div></div>
@@ -323,7 +326,7 @@ section{margin-top:30px}
         <a class="cta private" href="https://x.com/AhorraFacilES" target="_blank" rel="noopener">Pedir código por X</a><a class="cta private" href="https://t.me/ahorrafaciladmin" target="_blank" rel="noopener">Pedir código por Telegram</a>
       </article>
 
-      <article class="card" data-cat="apps" data-extra="1" data-name="correos prepago tarjeta recarga">
+      <article class="card" data-cat="apps" data-extra="1" data-name="correos prepago tarjeta recarga" data-expiry="2026-12-31" data-direct="1">
         <div class="card-top">
           <div class="avatar" style="background:#ffcc00;color:#0b2e1f" aria-hidden="true">C</div>
           <div><h3>Correos Prepago</h3><div class="badges"><span class="badge">Código directo</span><span class="badge soon">Hasta 31/12/2026</span></div></div>
@@ -335,7 +338,7 @@ section{margin-top:30px}
           <button type="button" class="copybtn" data-copy="JJP40">Copiar</button></div>
       </article>
 
-      <article class="card" data-cat="apps" data-extra="1" data-name="sumup pay pagos tarjeta">
+      <article class="card" data-cat="apps" data-extra="1" data-name="sumup pay pagos tarjeta" data-direct="1">
         <div class="card-top">
           <div class="avatar" style="background:#3063e9" aria-hidden="true">S</div>
           <div><h3>SumUp Pay</h3><div class="badges"><span class="badge">Enlace directo</span></div></div>
@@ -349,7 +352,7 @@ section{margin-top:30px}
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
       </article>
 
-      <article class="card" data-cat="apps" data-extra="1" data-name="myfin banco tarjeta pagos">
+      <article class="card" data-cat="apps" data-extra="1" data-name="myfin banco tarjeta pagos" data-expiry="2026-12-31" data-direct="1">
         <div class="card-top">
           <div class="avatar" style="background:#6c2bd9" aria-hidden="true">M</div>
           <div><h3>MyFin</h3><div class="badges"><span class="badge">Código directo</span><span class="badge soon">Hasta 31/12/2026</span></div></div>
@@ -362,7 +365,7 @@ section{margin-top:30px}
       </article>
 
 
-      <article class="card" data-cat="apps" data-extra="1" data-name="zen tarjeta pagos cuenta">
+      <article class="card" data-cat="apps" data-extra="1" data-name="zen tarjeta pagos cuenta" data-direct="1">
         <div class="card-top">
           <div class="avatar" style="background:#111111" aria-hidden="true">Z</div>
           <div><h3>ZEN</h3><div class="badges"><span class="badge">Enlace directo</span></div></div>
@@ -374,7 +377,7 @@ section{margin-top:30px}
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
       </article>
 
-      <article class="card" data-cat="apps" data-extra="1" data-name="ace money transfer transferencia internacional envio dinero">
+      <article class="card" data-cat="apps" data-extra="1" data-name="ace money transfer transferencia internacional envio dinero" data-direct="1">
         <div class="card-top">
           <div class="avatar" style="background:#e87722" aria-hidden="true">A</div>
           <div><h3>ACE Money Transfer</h3><div class="badges"><span class="badge">Código directo</span></div></div>
@@ -386,7 +389,7 @@ section{margin-top:30px}
           <button type="button" class="copybtn" data-copy="4444667">Copiar</button></div>
       </article>
 
-      <article class="card" data-cat="apps" data-extra="0" data-name="picodi cashback compras cupones descuentos">
+      <article class="card" data-cat="apps" data-extra="0" data-name="picodi cashback compras cupones descuentos" data-expiry="2027-03-01" data-direct="1">
         <div class="card-top">
           <div class="avatar" style="background:#d6336c" aria-hidden="true">P</div>
           <div><h3>Picodi</h3><div class="badges"><span class="badge">Enlace directo</span><span class="badge">Hasta 01/03/2027</span></div></div>
@@ -397,7 +400,7 @@ section{margin-top:30px}
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
       </article>
 
-      <article class="card" data-cat="apps" data-extra="0" data-name="topcashback cashback compras cupones descuentos marcas">
+      <article class="card" data-cat="apps" data-extra="0" data-name="topcashback cashback compras cupones descuentos marcas" data-direct="1">
         <div class="card-top">
           <div class="avatar" style="background:#d81e5b" aria-hidden="true">T</div>
           <div><h3>TopCashback</h3><div class="badges"><span class="badge">Enlace directo</span></div></div>
@@ -410,7 +413,7 @@ section{margin-top:30px}
       </article>
 
 
-      <article class="card" data-cat="apps" data-extra="0" data-name="mycashbacks cashback compras cupones descuentos">
+      <article class="card" data-cat="apps" data-extra="0" data-name="mycashbacks cashback compras cupones descuentos" data-direct="1">
         <div class="card-top">
           <div class="avatar" style="background:#009688" aria-hidden="true">M</div>
           <div><h3>mycashbacks</h3><div class="badges"><span class="badge">Enlace directo</span></div></div>
@@ -422,7 +425,7 @@ section{margin-top:30px}
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
       </article>
 
-      <article class="card" data-cat="apps" data-extra="0" data-name="crowncards crown cards sobres cartas pokemon coleccion">
+      <article class="card" data-cat="apps" data-extra="0" data-name="crowncards crown cards sobres cartas pokemon coleccion" data-direct="1">
         <div class="card-top">
           <div class="avatar" style="background:#7c3aed" aria-hidden="true">C</div>
           <div><h3>CrownCards</h3><div class="badges"><span class="badge">Código directo</span></div></div>
@@ -437,7 +440,7 @@ section{margin-top:30px}
       </article>
 
 
-      <article class="card" data-cat="apps" data-extra="1" data-name="krak kraken tarjeta pagos">
+      <article class="card" data-cat="apps" data-extra="1" data-name="krak kraken tarjeta pagos" data-direct="1">
         <div class="card-top">
           <div class="avatar" style="background:#111111" aria-hidden="true">K</div>
           <div><h3>Krak</h3><div class="badges"><span class="badge">Enlace directo</span></div></div>
@@ -449,7 +452,7 @@ section{margin-top:30px}
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
       </article>
 
-      <article class="card" data-cat="apps" data-extra="0" data-name="ria money transfer pausada codigo invalido">
+      <article class="card" data-cat="apps" data-extra="0" data-name="ria money transfer pausada codigo invalido" data-expiry="9999-12-31">
         <div class="card-top"><div class="avatar" style="background:#0057b8" aria-hidden="true">R</div><div><h3>Ria Money Transfer</h3><div class="badges"><span class="badge">⏸️ Pausada</span></div></div></div>
         <p class="reward"><span class="big">Pausada</span></p>
         <span class="extra">Código retirado temporalmente</span>
@@ -464,7 +467,7 @@ section{margin-top:30px}
     <div class="sec-head"><h2 id="h-cripto">Cripto e inversión</h2><span>acciones, bitcoin y cupones</span></div>
     <div class="cards">
 
-      <article class="card" data-cat="cripto" data-extra="1" data-name="myinvestor inversion fondos banco">
+      <article class="card" data-cat="cripto" data-extra="1" data-name="myinvestor inversion fondos banco" data-expiry="2026-12-31">
         <div class="card-top">
           <div class="avatar" style="background:#00b4a2" aria-hidden="true">M</div>
           <div><h3>MyInvestor</h3><div class="badges"><span class="badge">Código por privado</span><span class="badge soon">Hasta 31/12/2026</span></div></div>
@@ -487,7 +490,7 @@ section{margin-top:30px}
       </article>
 
 
-      <article class="card" data-cat="cripto" data-extra="1" data-name="kraken cripto bitcoin operar">
+      <article class="card" data-cat="cripto" data-extra="1" data-name="kraken cripto bitcoin operar" data-direct="1">
         <div class="card-top">
           <div class="avatar" style="background:#5841d9" aria-hidden="true">K</div>
           <div><h3>Kraken</h3><div class="badges"><span class="badge">Enlace directo</span></div></div>
@@ -501,7 +504,7 @@ section{margin-top:30px}
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
       </article>
 
-      <article class="card" data-cat="cripto" data-extra="0" data-name="okx cripto cupones deposito operar">
+      <article class="card" data-cat="cripto" data-extra="0" data-name="okx cripto cupones deposito operar" data-direct="1">
         <div class="card-top">
           <div class="avatar" style="background:#111111" aria-hidden="true">O</div>
           <div><h3>OKX</h3><div class="badges"><span class="badge">Enlace directo</span></div></div>
@@ -515,7 +518,7 @@ section{margin-top:30px}
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
       </article>
 
-      <article class="card" data-cat="cripto" data-extra="1" data-name="trading 212 trading212 accion invertir bolsa">
+      <article class="card" data-cat="cripto" data-extra="1" data-name="trading 212 trading212 accion invertir bolsa" data-expiry="2027-01-14" data-direct="1">
         <div class="card-top">
           <div class="avatar" style="background:#00c853" aria-hidden="true">T</div>
           <div><h3>Trading 212</h3><div class="badges"><span class="badge">Enlace directo</span><span class="badge">Hasta 14/01/2027</span></div></div>
@@ -527,19 +530,19 @@ section{margin-top:30px}
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
       </article>
 
-      <article class="card" data-cat="cripto" data-extra="0" data-name="twelve invertir bienvenida">
+      <article class="card" data-cat="cripto" data-extra="0" data-name="twelve invertir bienvenida" data-expiry="2027-01-13" data-direct="1">
         <div class="card-top">
           <div class="avatar" style="background:#1b4fd8" aria-hidden="true">T</div>
-          <div><h3>Twelve</h3><div class="badges"><span class="badge">Enlace directo</span></div></div>
+          <div><h3>Twelve</h3><div class="badges"><span class="badge">Enlace directo</span><span class="badge soon">Sorteo viaje 800 € hasta 13/01</span></div></div>
         </div>
         <p class="reward"><span class="big">25 € para invertir</span> para ti</p>
         <span class="extra none">Sin extra mío: 10 € de invitación + 15 € de bienvenida</span>
-        <p class="cond">Regístrate con mi enlace y suma los <b>10 € + 15 €</b> de la campaña.</p>
+        <p class="cond">Regístrate con mi enlace, confirma tu email y pulsa <b>«Me apunto al sorteo»</b> del viaje WeRoad valorado en <b>800 €</b> hasta el 13/01. Suma los <b>10 € + 15 €</b> para invertir, no retirables.</p>
         <a class="cta" href="https://twelve.finance/i/HCA3RV6" target="_blank" rel="noopener">Ir a Twelve
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
       </article>
 
-      <article class="card" data-cat="cripto" data-extra="1" data-name="coinbase bitcoin cripto compra">
+      <article class="card" data-cat="cripto" data-extra="1" data-name="coinbase bitcoin cripto compra" data-direct="1">
         <div class="card-top">
           <div class="avatar" style="background:#0052ff" aria-hidden="true">C</div>
           <div><h3>Coinbase</h3><div class="badges"><span class="badge">Enlace directo</span></div></div>
@@ -551,7 +554,7 @@ section{margin-top:30px}
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
       </article>
 
-      <article class="card" data-cat="cripto" data-extra="1" data-name="bit2me bitcoin cripto compra wallet">
+      <article class="card" data-cat="cripto" data-extra="1" data-name="bit2me bitcoin cripto compra wallet" data-direct="1">
         <div class="card-top">
           <div class="avatar" style="background:#ff6b00" aria-hidden="true">B</div>
           <div><h3>Bit2Me</h3><div class="badges"><span class="badge">Enlace directo</span></div></div>
@@ -564,7 +567,7 @@ section{margin-top:30px}
       </article>
 
 
-      <article class="card" data-cat="cripto" data-extra="1" data-name="ramp network cripto usdc comprar">
+      <article class="card" data-cat="cripto" data-extra="1" data-name="ramp network cripto usdc comprar" data-direct="1">
         <div class="card-top">
           <div class="avatar" style="background:#00a86b" aria-hidden="true">R</div>
           <div><h3>Ramp Network</h3><div class="badges"><span class="badge">Código directo</span></div></div>
@@ -576,7 +579,7 @@ section{margin-top:30px}
           <button type="button" class="copybtn" data-copy="5W9Z8V">Copiar</button></div>
       </article>
 
-      <article class="card" data-cat="cripto" data-extra="0" data-name="quantfury accion cripto gratis invertir">
+      <article class="card" data-cat="cripto" data-extra="0" data-name="quantfury accion cripto gratis invertir" data-direct="1">
         <div class="card-top"><div class="avatar" style="background:#00a99d" aria-hidden="true">Q</div><div><h3>Quantfury</h3><div class="badges"><span class="badge">Código directo</span></div></div></div>
         <p class="reward"><span class="big">Acción o cripto de 3 a 250 $</span> para ti</p>
         <span class="extra none">Sin extra mío por Bizum</span>
@@ -618,6 +621,12 @@ section{margin-top:30px}
     clearTimeout(toastTimer);
     toastTimer=setTimeout(function(){toast.classList.remove('show')},2600);
   }
+  var share=document.getElementById('share');
+  if(share)share.addEventListener('click',function(){
+    var url=location.href.split('#')[0];
+    if(navigator.share){navigator.share({title:'Ahorra y Gana',url:url}).catch(function(){})}
+    else if(navigator.clipboard){navigator.clipboard.writeText(url).then(function(){showToast('Enlace copiado')})}
+  });
   document.querySelectorAll('[data-copy]').forEach(function(btn){
     btn.addEventListener('click',function(){
       var code=btn.getAttribute('data-copy');
@@ -640,6 +649,12 @@ section{margin-top:30px}
   });
 
   var filter='all', query='';
+  // Orden: primero lo que caduca antes; pausadas al final
+  document.querySelectorAll('section[data-cat] .cards').forEach(function(box){
+    [].slice.call(box.children).sort(function(a,b){
+      return (a.getAttribute('data-expiry')||'9998-01-01').localeCompare(b.getAttribute('data-expiry')||'9998-01-01');
+    }).forEach(function(c){box.appendChild(c)});
+  });
   var cards=[].slice.call(document.querySelectorAll('.card'));
   var sections=[].slice.call(document.querySelectorAll('section[data-cat]'));
   var empty=document.getElementById('empty');
@@ -648,7 +663,9 @@ section{margin-top:30px}
     var visible=0;
     cards.forEach(function(card){
       var okFilter = filter==='all' || card.getAttribute('data-cat')===filter ||
-                     (filter==='extra' && card.getAttribute('data-extra')==='1');
+                     (filter==='extra' && card.getAttribute('data-extra')==='1') ||
+                     (filter==='soon' && card.getAttribute('data-expiry') && card.getAttribute('data-expiry')<='2027-01-31') ||
+                     (filter==='direct' && card.getAttribute('data-direct')==='1');
       var okQuery = !query || norm(card.getAttribute('data-name')+' '+card.textContent).indexOf(query)>-1;
       var show=okFilter&&okQuery;
       card.hidden=!show;
