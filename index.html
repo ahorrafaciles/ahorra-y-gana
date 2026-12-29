@@ -204,6 +204,19 @@ section{margin-top:30px}
 .cta{border:0;border-radius:13px;min-height:46px}
 .cta.private{background:#14231b}
 @media(prefers-color-scheme:dark){:root{--bg:#0d1712;--bg2:#122019;--ink:#eef7f1;--muted:#a9bbb0;--card:#16241c;--line:#26382d;--green-btn:#19b36b;--green-btn-ink:#fff}.handle,.filters button,.disclosure{background:#16241c;color:var(--ink)}.code-row{background:#101d15;border-color:#2b4033}.cta.private{background:#eef7f1;color:#14231b}}
+
+/* Liquid glass */
+body{background:radial-gradient(600px 400px at 15% -5%,rgba(255,210,63,.55),transparent 60%),radial-gradient(700px 500px at 95% 10%,rgba(61,214,140,.5),transparent 60%),radial-gradient(600px 600px at 50% 55%,rgba(90,180,255,.35),transparent 65%),linear-gradient(180deg,#dff5e6,#eef8f0 40%,#e6f2fb);background-attachment:fixed}
+.card,.search,.filters button,.handle,.disclosure,.stat,.code-row,.total,.piggy{background:rgba(255,255,255,.55)!important;backdrop-filter:blur(18px) saturate(160%);-webkit-backdrop-filter:blur(18px) saturate(160%);border:1px solid rgba(255,255,255,.75)!important;box-shadow:0 8px 32px rgba(20,60,40,.12),inset 0 1px 0 rgba(255,255,255,.9),inset 0 -1px 0 rgba(255,255,255,.35)}
+.card{border-radius:24px;position:relative;overflow:hidden}
+.card::before{content:"";position:absolute;inset:0 0 auto;height:45%;background:linear-gradient(180deg,rgba(255,255,255,.5),transparent);pointer-events:none}
+.total{color:#0b3d26!important;background:linear-gradient(135deg,rgba(20,154,91,.55),rgba(255,210,63,.45))!important}
+.toolbar{background:transparent}
+.filters button[aria-pressed="true"]{background:rgba(20,154,91,.85)!important;color:#fff}
+.cta{box-shadow:inset 0 1px 0 rgba(255,255,255,.6),0 6px 18px rgba(13,122,70,.3)}
+.badge,.extra{backdrop-filter:blur(8px)}
+@media(prefers-color-scheme:dark){body{background:radial-gradient(600px 400px at 15% -5%,rgba(255,210,63,.25),transparent 60%),radial-gradient(700px 500px at 95% 10%,rgba(61,214,140,.3),transparent 60%),linear-gradient(180deg,#07231a,#0a2a20)}.card,.search,.filters button,.handle,.disclosure,.code-row,.total,.piggy{background:rgba(20,45,35,.55)!important;border-color:rgba(255,255,255,.18)!important}.total{color:#eafff2!important}}
+@supports not (backdrop-filter:blur(1px)){.card,.search,.filters button,.handle,.disclosure{background:rgba(255,255,255,.92)!important}}
 </style>
 </head>
 <body>
