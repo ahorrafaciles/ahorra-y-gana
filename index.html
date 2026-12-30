@@ -4,7 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
-<link rel="icon" href="data:,">
+<link rel="canonical" href="https://ahorrafaciles.github.io/ahorra-y-gana/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='46' fill='%23ffd23f'/%3E%3Ctext x='50' y='66' text-anchor='middle' font-size='52' font-weight='800'%3E%E2%82%AC%3C/text%3E%3C/svg%3E">
+<meta property="og:type" content="website"><meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Ahorra y Gana | hasta 2.899 € en bonos verificados">
+<meta property="og:description" content="Bonos, cashback y planes amigo verificados. Ria pausada. Códigos privados por X o Telegram.">
+<meta property="og:url" content="https://ahorrafaciles.github.io/ahorra-y-gana/">
+<meta name="twitter:card" content="summary"><meta name="twitter:title" content="Ahorra y Gana | hasta 2.899 € en bonos verificados">
+<meta name="twitter:description" content="Empieza por lo que caduca el 31/12: Correos Prepago, MyFin y MyInvestor.">
 <title>Ahorra y Gana: hasta 2.899 € en bonos</title>
 <meta name="description" content="Planes amigo de bancos, apps y cripto con extra por Bizum. Enlaces de invitación de @AhorraFacilES.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -249,10 +256,11 @@ body{background:radial-gradient(600px 400px at 15% -5%,rgba(255,210,63,.55),tran
     </a>
     <div class="total"><span>Puedes ganar hasta</span><strong>2.899 €</strong><small>en 26 campañas activas · Ria pausada y fuera del total · máximo teórico, no garantizado</small></div>
     <button type="button" class="copybtn" id="share" style="margin-top:14px">📋 Copiar enlace de esta página</button>
-    <p class="disclosure">Son <strong>enlaces de invitación</strong>: si te registras con ellos, yo también gano recompensa. El extra te lo envío por Bizum cuando se me acredita la mía.</p>
+    <p class="disclosure"><strong>Actualizado 30/12/2026</strong> · Bonos verificados antes de publicar. Algunos enlaces son de referido: tú ganas tu bono y yo puedo ganar el mío; el extra por Bizum solo aplica donde lo indico. Nunca te pediré claves, DNI ni datos bancarios.</p>
   </header>
 
-  <div class="toolbar">
+<section aria-label="Caducan el 31 de diciembre" style="margin-top:18px"><div class="card" style="text-align:left"><h2 style="margin:0 0 6px">⏳ Caducan el 31/12</h2><p class="cond" style="margin:0">Quedan 2 días: <a href="#correos-prepago"><b>Correos Prepago</b></a> · <a href="#myfin"><b>MyFin</b></a> · <a href="#myinvestor"><b>MyInvestor</b></a>. Ria está pausada por código inválido.</p></div></section>
+    <div class="toolbar">
     <label class="search">
       <svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
       <input id="q" type="search" placeholder="Buscar: Coinbase, Santander, MyFin…" aria-label="Buscar campaña">
@@ -265,6 +273,9 @@ body{background:radial-gradient(600px 400px at 15% -5%,rgba(255,210,63,.55),tran
       <button type="button" data-filter="extra" aria-pressed="false">Con extra Bizum</button>
       <button type="button" data-filter="soon" aria-pressed="false">⏳ Caducan pronto</button>
       <button type="button" data-filter="direct" aria-pressed="false">Código/enlace directo</button>
+      <button type="button" data-filter="nonomina" aria-pressed="false">Sin nómina</button>
+      <button type="button" data-filter="fast" aria-pressed="false">Rápidas</button>
+      <button type="button" data-filter="big" aria-pressed="false">Mayor importe</button>
     </div>
   </div>
 
@@ -275,10 +286,10 @@ body{background:radial-gradient(600px 400px at 15% -5%,rgba(255,210,63,.55),tran
     <div class="sec-head"><h2 id="h-bancos">Bancos</h2><span>las promos grandes, código por privado</span></div>
     <div class="cards">
 
-      <article class="card" data-cat="bancos" data-extra="1" data-name="santander banco nomina ingreso recurrente">
+      <article id="santander" class="card" data-amount="840" data-nomina="1" data-cat="bancos" data-extra="1" data-name="santander banco nomina ingreso recurrente">
         <div class="card-top">
           <div class="avatar" style="background:#ec0000" aria-hidden="true">S</div>
-          <div><h3>Santander</h3><div class="badges"><span class="badge">Código por privado</span></div></div>
+          <div><h3><a href="#santander" aria-label="Enlace directo a Santander">Santander</a></h3><div class="badges"><span class="badge">Código por privado</span></div></div>
         </div>
         <p class="reward"><span class="big">Hasta 840 € brutos</span> para ti</p>
         <span class="extra">+ 30 € extra por Bizum</span>
@@ -286,10 +297,10 @@ body{background:radial-gradient(600px 400px at 15% -5%,rgba(255,210,63,.55),tran
         <a class="cta private" href="https://x.com/AhorraFacilES" target="_blank" rel="noopener">Pedir código por X</a><a class="cta private" href="https://t.me/ahorrafaciladmin" target="_blank" rel="noopener">Pedir código por Telegram</a>
       </article>
 
-      <article class="card" data-cat="bancos" data-extra="1" data-name="abanca banco nomina" data-expiry="2027-01-31">
+      <article id="abanca" class="card" data-amount="1200" data-nomina="1" data-cat="bancos" data-extra="1" data-name="abanca banco nomina" data-expiry="2027-01-31">
         <div class="card-top">
           <div class="avatar" style="background:#00549f" aria-hidden="true">A</div>
-          <div><h3>ABANCA</h3><div class="badges"><span class="badge">Código por privado</span><span class="badge">Hasta 31/01/2027</span></div></div>
+          <div><h3><a href="#abanca" aria-label="Enlace directo a ABANCA">ABANCA</a></h3><div class="badges"><span class="badge">Código por privado</span><span class="badge">Hasta 31/01/2027</span></div></div>
         </div>
         <p class="reward"><span class="big">405 € netos</span> con nómina ≥ 1.200 €<br>o <span class="big">150 € netos</span> con nómina de 800 a 1.199 €</p>
         <span class="extra">+ 30 € extra por Bizum</span>
@@ -297,10 +308,10 @@ body{background:radial-gradient(600px 400px at 15% -5%,rgba(255,210,63,.55),tran
         <a class="cta private" href="https://x.com/AhorraFacilES" target="_blank" rel="noopener">Pedir código por X</a><a class="cta private" href="https://t.me/ahorrafaciladmin" target="_blank" rel="noopener">Pedir código por Telegram</a>
       </article>
 
-      <article class="card" data-cat="bancos" data-extra="1" data-name="unicaja banco nomina" data-expiry="2027-01-31">
+      <article id="unicaja" class="card" data-amount="364.56" data-nomina="1" data-cat="bancos" data-extra="1" data-name="unicaja banco nomina" data-expiry="2027-01-31">
         <div class="card-top">
           <div class="avatar" style="background:#007a33" aria-hidden="true">U</div>
-          <div><h3>Unicaja</h3><div class="badges"><span class="badge">Código por privado</span><span class="badge">Hasta 31/01/2027</span></div></div>
+          <div><h3><a href="#unicaja" aria-label="Enlace directo a Unicaja">Unicaja</a></h3><div class="badges"><span class="badge">Código por privado</span><span class="badge">Hasta 31/01/2027</span></div></div>
         </div>
         <p class="reward"><span class="big">Hasta 364,56 € netos</span> para ti</p>
         <span class="extra">+ 20 € extra por Bizum</span>
@@ -308,10 +319,10 @@ body{background:radial-gradient(600px 400px at 15% -5%,rgba(255,210,63,.55),tran
         <a class="cta private" href="https://x.com/AhorraFacilES" target="_blank" rel="noopener">Pedir código por X</a><a class="cta private" href="https://t.me/ahorrafaciladmin" target="_blank" rel="noopener">Pedir código por Telegram</a>
       </article>
 
-      <article class="card" data-cat="bancos" data-extra="1" data-name="openbank banco" data-expiry="2027-01-15">
+      <article id="openbank" class="card" data-amount="95" data-nomina="1" data-cat="bancos" data-extra="1" data-name="openbank banco" data-expiry="2027-01-15">
         <div class="card-top">
           <div class="avatar" style="background:#e30613" aria-hidden="true">O</div>
-          <div><h3>Openbank</h3><div class="badges"><span class="badge">Código por privado</span><span class="badge">Hasta 15/01/2027</span></div></div>
+          <div><h3><a href="#openbank" aria-label="Enlace directo a Openbank">Openbank</a></h3><div class="badges"><span class="badge">Código por privado</span><span class="badge">Hasta 15/01/2027</span></div></div>
         </div>
         <p class="reward"><span class="big">70 € netos</span> de Openbank</p>
         <span class="extra">+ 25 € extra por Bizum = 95 € en total</span>
@@ -328,10 +339,10 @@ body{background:radial-gradient(600px 400px at 15% -5%,rgba(255,210,63,.55),tran
     <div class="sec-head"><h2 id="h-apps">Apps y dinero</h2><span>rápidas, en minutos</span></div>
     <div class="cards">
 
-      <article class="card" data-cat="apps" data-extra="1" data-name="wise transferencia tarjeta internacional">
+      <article id="wise" class="card" data-amount="500" data-nomina="0" data-cat="apps" data-extra="1" data-name="wise transferencia tarjeta internacional">
         <div class="card-top">
           <div class="avatar" style="background:#163300" aria-hidden="true">W</div>
-          <div><h3>Wise</h3><div class="badges"><span class="badge">Código por privado</span></div></div>
+          <div><h3><a href="#wise" aria-label="Enlace directo a Wise">Wise</a></h3><div class="badges"><span class="badge">Código por privado</span></div></div>
         </div>
         <p class="reward"><span class="big">Tarjeta gratis</span> o transferencia gratis hasta 500 €</p>
         <span class="extra">+ 15 € extra por Bizum</span>
@@ -339,10 +350,10 @@ body{background:radial-gradient(600px 400px at 15% -5%,rgba(255,210,63,.55),tran
         <a class="cta private" href="https://x.com/AhorraFacilES" target="_blank" rel="noopener">Pedir código por X</a><a class="cta private" href="https://t.me/ahorrafaciladmin" target="_blank" rel="noopener">Pedir código por Telegram</a>
       </article>
 
-      <article class="card" data-cat="apps" data-extra="1" data-name="correos prepago tarjeta recarga" data-expiry="2026-12-31" data-direct="1">
+      <article id="correos-prepago" class="card" data-amount="52" data-nomina="0" data-cat="apps" data-extra="1" data-name="correos prepago tarjeta recarga" data-expiry="2026-12-31" data-direct="1">
         <div class="card-top">
           <div class="avatar" style="background:#ffcc00;color:#0b2e1f" aria-hidden="true">C</div>
-          <div><h3>Correos Prepago</h3><div class="badges"><span class="badge">Código directo</span><span class="badge soon">Hasta 31/12/2026</span></div></div>
+          <div><h3><a href="#correos-prepago" aria-label="Enlace directo a Correos Prepago">Correos Prepago</a></h3><div class="badges"><span class="badge">Código directo</span><span class="badge soon">Hasta 31/12/2026</span></div></div>
         </div>
         <p class="reward"><span class="big">10 €</span> para ti</p>
         <span class="extra">+ 5 € extra por Bizum</span>
@@ -351,10 +362,10 @@ body{background:radial-gradient(600px 400px at 15% -5%,rgba(255,210,63,.55),tran
           <button type="button" class="copybtn" data-copy="JJP40">Copiar</button></div>
       </article>
 
-      <article class="card" data-cat="apps" data-extra="1" data-name="sumup pay pagos tarjeta" data-direct="1">
+      <article id="sumup-pay" class="card" data-amount="10" data-nomina="0" data-cat="apps" data-extra="1" data-name="sumup pay pagos tarjeta" data-direct="1">
         <div class="card-top">
           <div class="avatar" style="background:#3063e9" aria-hidden="true">S</div>
-          <div><h3>SumUp Pay</h3><div class="badges"><span class="badge">Enlace directo</span></div></div>
+          <div><h3><a href="#sumup-pay" aria-label="Enlace directo a SumUp Pay">SumUp Pay</a></h3><div class="badges"><span class="badge">Enlace directo</span></div></div>
         </div>
         <p class="reward"><span class="big">10 €</span> para ti</p>
         <span class="extra">+ 3 € extra por Bizum</span>
@@ -365,10 +376,10 @@ body{background:radial-gradient(600px 400px at 15% -5%,rgba(255,210,63,.55),tran
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
       </article>
 
-      <article class="card" data-cat="apps" data-extra="1" data-name="myfin banco tarjeta pagos" data-expiry="2026-12-31" data-direct="1">
+      <article id="myfin" class="card" data-amount="10" data-nomina="0" data-cat="apps" data-extra="1" data-name="myfin banco tarjeta pagos" data-expiry="2026-12-31" data-direct="1">
         <div class="card-top">
           <div class="avatar" style="background:#6c2bd9" aria-hidden="true">M</div>
-          <div><h3>MyFin</h3><div class="badges"><span class="badge">Código directo</span><span class="badge soon">Hasta 31/12/2026</span></div></div>
+          <div><h3><a href="#myfin" aria-label="Enlace directo a MyFin">MyFin</a></h3><div class="badges"><span class="badge">Código directo</span><span class="badge soon">Hasta 31/12/2026</span></div></div>
         </div>
         <p class="reward"><span class="big">10 €</span> para ti</p>
         <span class="extra">+ 3 € extra por Bizum</span>
@@ -378,10 +389,10 @@ body{background:radial-gradient(600px 400px at 15% -5%,rgba(255,210,63,.55),tran
       </article>
 
 
-      <article class="card" data-cat="apps" data-extra="1" data-name="zen tarjeta pagos cuenta" data-direct="1">
+      <article id="zen" class="card" data-amount="12" data-nomina="0" data-cat="apps" data-extra="1" data-name="zen tarjeta pagos cuenta" data-direct="1">
         <div class="card-top">
           <div class="avatar" style="background:#111111" aria-hidden="true">Z</div>
-          <div><h3>ZEN</h3><div class="badges"><span class="badge">Enlace directo</span></div></div>
+          <div><h3><a href="#zen" aria-label="Enlace directo a ZEN">ZEN</a></h3><div class="badges"><span class="badge">Enlace directo</span></div></div>
         </div>
         <p class="reward"><span class="big">Bono de 2 a 7 €</span> para ti</p>
         <span class="extra">+ 5 € extra por Bizum = 7-12 € en total</span>
@@ -390,10 +401,10 @@ body{background:radial-gradient(600px 400px at 15% -5%,rgba(255,210,63,.55),tran
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
       </article>
 
-      <article class="card" data-cat="apps" data-extra="1" data-name="ace money transfer transferencia internacional envio dinero" data-direct="1">
+      <article id="ace-money-transfer" class="card" data-amount="100" data-nomina="0" data-cat="apps" data-extra="1" data-name="ace money transfer transferencia internacional envio dinero" data-direct="1">
         <div class="card-top">
           <div class="avatar" style="background:#e87722" aria-hidden="true">A</div>
-          <div><h3>ACE Money Transfer</h3><div class="badges"><span class="badge">Código directo</span></div></div>
+          <div><h3><a href="#ace-money-transfer" aria-label="Enlace directo a ACE Money Transfer">ACE Money Transfer</a></h3><div class="badges"><span class="badge">Código directo</span></div></div>
         </div>
         <p class="reward"><span class="big">10 € de crédito</span> para ti</p>
         <span class="extra">+ 3 € extra por Bizum</span>
@@ -402,10 +413,10 @@ body{background:radial-gradient(600px 400px at 15% -5%,rgba(255,210,63,.55),tran
           <button type="button" class="copybtn" data-copy="4444667">Copiar</button></div>
       </article>
 
-      <article class="card" data-cat="apps" data-extra="0" data-name="picodi cashback compras cupones descuentos" data-expiry="2027-03-01" data-direct="1">
+      <article id="picodi" class="card" data-amount="20" data-nomina="0" data-cat="apps" data-extra="0" data-name="picodi cashback compras cupones descuentos" data-expiry="2027-03-01" data-direct="1">
         <div class="card-top">
           <div class="avatar" style="background:#d6336c" aria-hidden="true">P</div>
-          <div><h3>Picodi</h3><div class="badges"><span class="badge">Enlace directo</span><span class="badge">Hasta 01/03/2027</span></div></div>
+          <div><h3><a href="#picodi" aria-label="Enlace directo a Picodi">Picodi</a></h3><div class="badges"><span class="badge">Enlace directo</span><span class="badge">Hasta 01/03/2027</span></div></div>
         </div>
         <p class="reward"><span class="big">4 €</span> para ti</p>
         <p class="cond">Haz pedidos con cashback de <b>20 € o más</b> confirmados antes del <b>01/03/2027</b> y Picodi nos da <b>4 € a cada uno</b>. Mínimo de retiro: <b>5 €</b>.</p>
@@ -413,10 +424,10 @@ body{background:radial-gradient(600px 400px at 15% -5%,rgba(255,210,63,.55),tran
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
       </article>
 
-      <article class="card" data-cat="apps" data-extra="0" data-name="topcashback cashback compras cupones descuentos marcas" data-direct="1">
+      <article id="topcashback" class="card" data-amount="10" data-nomina="0" data-cat="apps" data-extra="0" data-name="topcashback cashback compras cupones descuentos marcas" data-direct="1">
         <div class="card-top">
           <div class="avatar" style="background:#d81e5b" aria-hidden="true">T</div>
-          <div><h3>TopCashback</h3><div class="badges"><span class="badge">Enlace directo</span></div></div>
+          <div><h3><a href="#topcashback" aria-label="Enlace directo a TopCashback">TopCashback</a></h3><div class="badges"><span class="badge">Enlace directo</span></div></div>
         </div>
         <p class="reward"><span class="big">5 €</span> para ti</p>
         <span class="extra none">Sin extra mío por Bizum</span>
@@ -426,10 +437,10 @@ body{background:radial-gradient(600px 400px at 15% -5%,rgba(255,210,63,.55),tran
       </article>
 
 
-      <article class="card" data-cat="apps" data-extra="0" data-name="mycashbacks cashback compras cupones descuentos" data-direct="1">
+      <article id="mycashbacks" class="card" data-amount="30" data-nomina="0" data-cat="apps" data-extra="0" data-name="mycashbacks cashback compras cupones descuentos" data-direct="1">
         <div class="card-top">
           <div class="avatar" style="background:#009688" aria-hidden="true">M</div>
-          <div><h3>mycashbacks</h3><div class="badges"><span class="badge">Enlace directo</span></div></div>
+          <div><h3><a href="#mycashbacks" aria-label="Enlace directo a mycashbacks">mycashbacks</a></h3><div class="badges"><span class="badge">Enlace directo</span></div></div>
         </div>
         <p class="reward"><span class="big">10 €</span> para ti</p>
         <span class="extra none">Sin extra mío por Bizum</span>
@@ -438,10 +449,10 @@ body{background:radial-gradient(600px 400px at 15% -5%,rgba(255,210,63,.55),tran
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
       </article>
 
-      <article class="card" data-cat="apps" data-extra="0" data-name="crowncards crown cards sobres cartas pokemon coleccion" data-direct="1">
+      <article id="crowncards" class="card" data-amount="0" data-nomina="0" data-cat="apps" data-extra="0" data-name="crowncards crown cards sobres cartas pokemon coleccion" data-direct="1">
         <div class="card-top">
           <div class="avatar" style="background:#7c3aed" aria-hidden="true">C</div>
-          <div><h3>CrownCards</h3><div class="badges"><span class="badge">Código directo</span></div></div>
+          <div><h3><a href="#crowncards" aria-label="Enlace directo a CrownCards">CrownCards</a></h3><div class="badges"><span class="badge">Código directo</span></div></div>
         </div>
         <p class="reward"><span class="big">5 sobres gratis</span> para ti</p>
         <span class="extra none">Sin extra mío por Bizum</span>
@@ -453,10 +464,10 @@ body{background:radial-gradient(600px 400px at 15% -5%,rgba(255,210,63,.55),tran
       </article>
 
 
-      <article class="card" data-cat="apps" data-extra="1" data-name="krak kraken tarjeta pagos" data-direct="1">
+      <article id="krak" class="card" data-amount="13" data-nomina="0" data-cat="apps" data-extra="1" data-name="krak kraken tarjeta pagos" data-direct="1">
         <div class="card-top">
           <div class="avatar" style="background:#111111" aria-hidden="true">K</div>
-          <div><h3>Krak</h3><div class="badges"><span class="badge">Enlace directo</span></div></div>
+          <div><h3><a href="#krak" aria-label="Enlace directo a Krak">Krak</a></h3><div class="badges"><span class="badge">Enlace directo</span></div></div>
         </div>
         <p class="reward"><span class="big">13 €</span> para ti</p>
         <span class="extra">10 € de Krak + 3 € extra míos por Bizum</span>
@@ -465,8 +476,8 @@ body{background:radial-gradient(600px 400px at 15% -5%,rgba(255,210,63,.55),tran
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
       </article>
 
-      <article class="card" data-cat="apps" data-extra="0" data-name="ria money transfer pausada codigo invalido" data-expiry="9999-12-31">
-        <div class="card-top"><div class="avatar" style="background:#0057b8" aria-hidden="true">R</div><div><h3>Ria Money Transfer</h3><div class="badges"><span class="badge">⏸️ Pausada</span></div></div></div>
+      <article id="ria-money-transfer" class="card" data-amount="0" data-nomina="0" data-cat="apps" data-extra="0" data-name="ria money transfer pausada codigo invalido" data-expiry="9999-12-31">
+        <div class="card-top"><div class="avatar" style="background:#0057b8" aria-hidden="true">R</div><div><h3><a href="#ria-money-transfer" aria-label="Enlace directo a Ria Money Transfer">Ria Money Transfer</a></h3><div class="badges"><span class="badge">⏸️ Pausada</span></div></div></div>
         <p class="reward"><span class="big">Pausada</span></p>
         <span class="extra">Código retirado temporalmente</span>
         <p class="cond"><b>No uses el código anterior: ahora sale inválido.</b> Campaña pausada el 29/12/2026 hasta verificar un código válido. No confirmes ningún envío esperando el descuento.</p>
@@ -480,10 +491,10 @@ body{background:radial-gradient(600px 400px at 15% -5%,rgba(255,210,63,.55),tran
     <div class="sec-head"><h2 id="h-cripto">Cripto e inversión</h2><span>acciones, bitcoin y cupones</span></div>
     <div class="cards">
 
-      <article class="card" data-cat="cripto" data-extra="1" data-name="myinvestor inversion fondos banco" data-expiry="2026-12-31">
+      <article id="myinvestor" class="card" data-amount="1000" data-nomina="0" data-cat="cripto" data-extra="1" data-name="myinvestor inversion fondos banco" data-expiry="2026-12-31">
         <div class="card-top">
           <div class="avatar" style="background:#00b4a2" aria-hidden="true">M</div>
-          <div><h3>MyInvestor</h3><div class="badges"><span class="badge">Código por privado</span><span class="badge soon">Hasta 31/12/2026</span></div></div>
+          <div><h3><a href="#myinvestor" aria-label="Enlace directo a MyInvestor">MyInvestor</a></h3><div class="badges"><span class="badge">Código por privado</span><span class="badge soon">Hasta 31/12/2026</span></div></div>
         </div>
         <p class="reward"><span class="big">25 € brutos</span> (20,25 € netos) para ti</p>
         <span class="extra">+ 5 € extra por Bizum</span>
@@ -491,10 +502,10 @@ body{background:radial-gradient(600px 400px at 15% -5%,rgba(255,210,63,.55),tran
         <a class="cta private" href="https://x.com/AhorraFacilES" target="_blank" rel="noopener">Pedir código por X</a><a class="cta private" href="https://t.me/ahorrafaciladmin" target="_blank" rel="noopener">Pedir código por Telegram</a>
       </article>
 
-<article class="card" data-cat="cripto" data-extra="1" data-name="robinhood cripto bitcoin invertir">
+<article id="robinhood" class="card" data-amount="35" data-nomina="0" data-cat="cripto" data-extra="1" data-name="robinhood cripto bitcoin invertir">
         <div class="card-top">
           <div class="avatar" style="background:#00c805" aria-hidden="true">R</div>
-          <div><h3>Robinhood</h3><div class="badges"><span class="badge">Enlace por privado</span></div></div>
+          <div><h3><a href="#robinhood" aria-label="Enlace directo a Robinhood">Robinhood</a></h3><div class="badges"><span class="badge">Enlace por privado</span></div></div>
         </div>
         <p class="reward"><span class="big">30 € en criptomonedas</span> para ti</p>
         <span class="extra">+ 5 € extra por Bizum = 35 € en total</span>
@@ -503,10 +514,10 @@ body{background:radial-gradient(600px 400px at 15% -5%,rgba(255,210,63,.55),tran
       </article>
 
 
-      <article class="card" data-cat="cripto" data-extra="1" data-name="kraken cripto bitcoin operar" data-direct="1">
+      <article id="kraken" class="card" data-amount="200" data-nomina="0" data-cat="cripto" data-extra="1" data-name="kraken cripto bitcoin operar" data-direct="1">
         <div class="card-top">
           <div class="avatar" style="background:#5841d9" aria-hidden="true">K</div>
-          <div><h3>Kraken</h3><div class="badges"><span class="badge">Enlace directo</span></div></div>
+          <div><h3><a href="#kraken" aria-label="Enlace directo a Kraken">Kraken</a></h3><div class="badges"><span class="badge">Enlace directo</span></div></div>
         </div>
         <p class="reward"><span class="big">30 €</span> para ti</p>
         <span class="extra">+ 5 € extra por Bizum = 35 € en total</span>
@@ -517,10 +528,10 @@ body{background:radial-gradient(600px 400px at 15% -5%,rgba(255,210,63,.55),tran
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
       </article>
 
-      <article class="card" data-cat="cripto" data-extra="0" data-name="okx cripto cupones deposito operar" data-direct="1">
+      <article id="okx" class="card" data-amount="200" data-nomina="0" data-cat="cripto" data-extra="0" data-name="okx cripto cupones deposito operar" data-direct="1">
         <div class="card-top">
           <div class="avatar" style="background:#111111" aria-hidden="true">O</div>
-          <div><h3>OKX</h3><div class="badges"><span class="badge">Enlace directo</span></div></div>
+          <div><h3><a href="#okx" aria-label="Enlace directo a OKX">OKX</a></h3><div class="badges"><span class="badge">Enlace directo</span></div></div>
         </div>
         <p class="reward"><span class="big">Cupones de 50 € + 100 €</span> para ti</p>
         <span class="extra none">Sin extra mío: la recompensa es de OKX</span>
@@ -531,10 +542,10 @@ body{background:radial-gradient(600px 400px at 15% -5%,rgba(255,210,63,.55),tran
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
       </article>
 
-      <article class="card" data-cat="cripto" data-extra="1" data-name="trading 212 trading212 accion invertir bolsa" data-expiry="2027-01-14" data-direct="1">
+      <article id="trading-212" class="card" data-amount="100" data-nomina="0" data-cat="cripto" data-extra="1" data-name="trading 212 trading212 accion invertir bolsa" data-expiry="2027-01-14" data-direct="1">
         <div class="card-top">
           <div class="avatar" style="background:#00c853" aria-hidden="true">T</div>
-          <div><h3>Trading 212</h3><div class="badges"><span class="badge">Enlace directo</span><span class="badge">Hasta 14/01/2027</span></div></div>
+          <div><h3><a href="#trading-212" aria-label="Enlace directo a Trading 212">Trading 212</a></h3><div class="badges"><span class="badge">Enlace directo</span><span class="badge">Hasta 14/01/2027</span></div></div>
         </div>
         <p class="reward"><span class="big">Acción de 8 a 100 €</span> para ti</p>
         <span class="extra">+ 25 % de mi recompensa por Bizum</span>
@@ -543,10 +554,10 @@ body{background:radial-gradient(600px 400px at 15% -5%,rgba(255,210,63,.55),tran
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
       </article>
 
-      <article class="card" data-cat="cripto" data-extra="0" data-name="twelve invertir bienvenida" data-expiry="2027-01-13" data-direct="1">
+      <article id="twelve" class="card" data-amount="800" data-nomina="0" data-cat="cripto" data-extra="0" data-name="twelve invertir bienvenida" data-expiry="2027-01-13" data-direct="1">
         <div class="card-top">
           <div class="avatar" style="background:#1b4fd8" aria-hidden="true">T</div>
-          <div><h3>Twelve</h3><div class="badges"><span class="badge">Enlace directo</span><span class="badge soon">Sorteo viaje 800 € hasta 13/01</span></div></div>
+          <div><h3><a href="#twelve" aria-label="Enlace directo a Twelve">Twelve</a></h3><div class="badges"><span class="badge">Enlace directo</span><span class="badge soon">Sorteo viaje 800 € hasta 13/01</span></div></div>
         </div>
         <p class="reward"><span class="big">25 € para invertir</span> para ti</p>
         <span class="extra none">Sin extra mío: 10 € de invitación + 15 € de bienvenida</span>
@@ -555,10 +566,10 @@ body{background:radial-gradient(600px 400px at 15% -5%,rgba(255,210,63,.55),tran
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
       </article>
 
-      <article class="card" data-cat="cripto" data-extra="1" data-name="coinbase bitcoin cripto compra" data-direct="1">
+      <article id="coinbase" class="card" data-amount="20" data-nomina="0" data-cat="cripto" data-extra="1" data-name="coinbase bitcoin cripto compra" data-direct="1">
         <div class="card-top">
           <div class="avatar" style="background:#0052ff" aria-hidden="true">C</div>
-          <div><h3>Coinbase</h3><div class="badges"><span class="badge">Enlace directo</span></div></div>
+          <div><h3><a href="#coinbase" aria-label="Enlace directo a Coinbase">Coinbase</a></h3><div class="badges"><span class="badge">Enlace directo</span></div></div>
         </div>
         <p class="reward"><span class="big">20 € en Bitcoin</span> para ti</p>
         <span class="extra">+ 3 € extra por Bizum</span>
@@ -567,10 +578,10 @@ body{background:radial-gradient(600px 400px at 15% -5%,rgba(255,210,63,.55),tran
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
       </article>
 
-      <article class="card" data-cat="cripto" data-extra="1" data-name="bit2me bitcoin cripto compra wallet" data-direct="1">
+      <article id="bit2me" class="card" data-amount="100" data-nomina="0" data-cat="cripto" data-extra="1" data-name="bit2me bitcoin cripto compra wallet" data-direct="1">
         <div class="card-top">
           <div class="avatar" style="background:#ff6b00" aria-hidden="true">B</div>
-          <div><h3>Bit2Me</h3><div class="badges"><span class="badge">Enlace directo</span></div></div>
+          <div><h3><a href="#bit2me" aria-label="Enlace directo a Bit2Me">Bit2Me</a></h3><div class="badges"><span class="badge">Enlace directo</span></div></div>
         </div>
         <p class="reward"><span class="big">10 €</span> para ti</p>
         <span class="extra">+ 2 € extra por Bizum = 12 € en total</span>
@@ -580,10 +591,10 @@ body{background:radial-gradient(600px 400px at 15% -5%,rgba(255,210,63,.55),tran
       </article>
 
 
-      <article class="card" data-cat="cripto" data-extra="1" data-name="ramp network cripto usdc comprar" data-direct="1">
+      <article id="ramp-network" class="card" data-amount="2" data-nomina="0" data-cat="cripto" data-extra="1" data-name="ramp network cripto usdc comprar" data-direct="1">
         <div class="card-top">
           <div class="avatar" style="background:#00a86b" aria-hidden="true">R</div>
-          <div><h3>Ramp Network</h3><div class="badges"><span class="badge">Código directo</span></div></div>
+          <div><h3><a href="#ramp-network" aria-label="Enlace directo a Ramp Network">Ramp Network</a></h3><div class="badges"><span class="badge">Código directo</span></div></div>
         </div>
         <p class="reward"><span class="big">Hasta 8 USDC</span> para ti</p>
         <span class="extra">+ 2 € extra por Bizum</span>
@@ -592,8 +603,8 @@ body{background:radial-gradient(600px 400px at 15% -5%,rgba(255,210,63,.55),tran
           <button type="button" class="copybtn" data-copy="5W9Z8V">Copiar</button></div>
       </article>
 
-      <article class="card" data-cat="cripto" data-extra="0" data-name="quantfury accion cripto gratis invertir" data-direct="1">
-        <div class="card-top"><div class="avatar" style="background:#00a99d" aria-hidden="true">Q</div><div><h3>Quantfury</h3><div class="badges"><span class="badge">Código directo</span></div></div></div>
+      <article id="quantfury" class="card" data-amount="50" data-nomina="0" data-cat="cripto" data-extra="0" data-name="quantfury accion cripto gratis invertir" data-direct="1">
+        <div class="card-top"><div class="avatar" style="background:#00a99d" aria-hidden="true">Q</div><div><h3><a href="#quantfury" aria-label="Enlace directo a Quantfury">Quantfury</a></h3><div class="badges"><span class="badge">Código directo</span></div></div></div>
         <p class="reward"><span class="big">Acción o cripto de 3 a 250 $</span> para ti</p>
         <span class="extra none">Sin extra mío por Bizum</span>
         <p class="cond">Regístrate con mi código, financia tu cuenta con <b>50 €</b> y reclama tu recompensa aleatoria. Retirable tras <b>90 días</b>; no retires antes o la pierdes. Valor variable, trading con riesgo.</p>
@@ -601,10 +612,10 @@ body{background:radial-gradient(600px 400px at 15% -5%,rgba(255,210,63,.55),tran
         <a class="cta" href="https://onelink.to/quantfury-es" target="_blank" rel="noopener">Ir a Quantfury</a>
       </article>
 
-      <article class="card" data-cat="cripto" data-extra="1" data-name="pump fun pumpfun memecoin cripto bono">
+      <article id="pump-fun" class="card" data-amount="20" data-nomina="0" data-cat="cripto" data-extra="1" data-name="pump fun pumpfun memecoin cripto bono">
         <div class="card-top">
           <div class="avatar" style="background:#111111;color:#7ee787" aria-hidden="true">P</div>
-          <div><h3>pump.fun</h3><div class="badges"><span class="badge">Código por privado</span></div></div>
+          <div><h3><a href="#pump-fun" aria-label="Enlace directo a pump.fun">pump.fun</a></h3><div class="badges"><span class="badge">Código por privado</span></div></div>
         </div>
         <p class="reward"><span class="big">Bono match según tu app</span> para ti</p>
         <span class="extra">+ 15 € extra por Bizum si el match es de 35 $ · + 20 € si es de 50 $</span>
@@ -678,7 +689,10 @@ body{background:radial-gradient(600px 400px at 15% -5%,rgba(255,210,63,.55),tran
       var okFilter = filter==='all' || card.getAttribute('data-cat')===filter ||
                      (filter==='extra' && card.getAttribute('data-extra')==='1') ||
                      (filter==='soon' && card.getAttribute('data-expiry') && card.getAttribute('data-expiry')<='2027-01-31') ||
-                     (filter==='direct' && card.getAttribute('data-direct')==='1');
+                     (filter==='direct' && card.getAttribute('data-direct')==='1') ||
+                     (filter==='nonomina' && card.getAttribute('data-nomina')==='0' && !card.querySelector('.badge')?.textContent.includes('Pausada')) ||
+                     (filter==='fast' && card.getAttribute('data-cat')==='apps') ||
+                     (filter==='big' && parseFloat(card.getAttribute('data-amount')||'0')>=100);
       var okQuery = !query || norm(card.getAttribute('data-name')+' '+card.textContent).indexOf(query)>-1;
       var show=okFilter&&okQuery;
       card.hidden=!show;
