@@ -225,6 +225,28 @@ body{background:radial-gradient(600px 400px at 15% -5%,rgba(255,210,63,.55),tran
 @media(prefers-color-scheme:dark){body{background:radial-gradient(600px 400px at 15% -5%,rgba(255,210,63,.25),transparent 60%),radial-gradient(700px 500px at 95% 10%,rgba(61,214,140,.3),transparent 60%),linear-gradient(180deg,#07231a,#0a2a20)}.card,.search,.filters button,.handle,.disclosure,.code-row,.total,.piggy{background:rgba(20,45,35,.55)!important;border-color:rgba(255,255,255,.18)!important}.total{color:#eafff2!important}}
 @supports not (backdrop-filter:blur(1px)){.card,.search,.filters button,.handle,.disclosure{background:rgba(255,255,255,.92)!important}}
 
+
+/* Landing patterns (inspiración genérica, sin recursos copiados) */
+.hero{padding-top:26px}
+.eyebrow{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;color:var(--green-d);background:rgba(255,255,255,.65);border:1px solid rgba(255,255,255,.8);border-radius:999px;padding:7px 13px;margin-bottom:14px;backdrop-filter:blur(10px)}
+.hero h1{font-size:40px;letter-spacing:-.035em}
+.hero .sub{font-size:16px;max-width:460px}
+.hero-ctas{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:20px auto 6px;max-width:520px}
+.cta-main{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:54px;padding:14px 22px;border-radius:999px;background:linear-gradient(135deg,#0d7a46,#19b36b);color:#fff;text-decoration:none;font-weight:800;font-size:15.5px;box-shadow:0 10px 24px rgba(13,122,70,.35),inset 0 1px 0 rgba(255,255,255,.5);transition:transform .12s,filter .12s}
+.cta-main:hover{filter:brightness(1.07)} .cta-main:active{transform:scale(.98)}
+.cta-ghost{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:14px 20px;border-radius:999px;background:rgba(255,255,255,.6);border:1.5px solid var(--line);color:var(--ink);text-decoration:none;font-weight:800;font-size:15px;backdrop-filter:blur(10px)}
+.microcopy{font-size:12.5px;color:var(--muted);font-weight:600;margin:8px auto 0}
+.trust-row{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:16px auto 2px;max-width:520px}
+.trust-row span{font-size:12.5px;font-weight:700;color:var(--muted);background:rgba(255,255,255,.5);border:1px solid rgba(255,255,255,.7);padding:6px 11px;border-radius:999px;backdrop-filter:blur(8px)}
+.card{scroll-margin-top:150px;transition:transform .15s,box-shadow .15s}
+@media(hover:hover){.card:hover{transform:translateY(-2px)}}
+.sec-head{border-left:5px solid var(--green);padding-left:10px}
+.reward .big{font-size:22px}
+.cta{font-size:15.5px}
+.cta:focus-visible,.cta-main:focus-visible,.cta-ghost:focus-visible{outline:3px solid var(--yellow);outline-offset:2px}
+@media(prefers-color-scheme:dark){.eyebrow,.cta-ghost,.trust-row span{background:rgba(20,45,35,.6);border-color:rgba(255,255,255,.18);color:var(--ink)}.eyebrow{color:#7be8ae}}
+@media(max-width:420px){.hero h1{font-size:34px}.hero-ctas a{width:100%}}
+
 </style>
 </head>
 <body>
@@ -245,8 +267,15 @@ body{background:radial-gradient(600px 400px at 15% -5%,rgba(255,210,63,.55),tran
         <text x="51" y="27.5" text-anchor="middle" font-family="Plus Jakarta Sans,sans-serif" font-size="13" font-weight="800" fill="#0b2e1f">€</text>
       </svg>
     </div>
+    <span class="eyebrow">✅ Bonos verificados · 30/12/2026</span>
     <h1>Ahorra y Gana</h1>
     <p class="sub">Todos mis <strong>planes amigo</strong> en un solo sitio: bancos, apps y cripto. En muchos te doy un <strong>extra por Bizum</strong> además de la recompensa oficial.</p>
+    <div class="hero-ctas">
+      <a class="cta-main" href="#caducan">⏳ Ver las que caducan el 31/12 →</a>
+      <a class="cta-ghost" href="#list">Ver todas las promos ↓</a>
+    </div>
+    <p class="microcopy">Sin registro para mirar · Tardas 1 minuto en elegir</p>
+    <div class="trust-row"><span>✓ Verificado antes de publicar</span><span>🎁 Extra por Bizum donde se indica</span><span>🔒 Nunca claves ni DNI</span></div>
     <a class="handle" href="https://x.com/AhorraFacilES" target="_blank" rel="noopener">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3l-4.9-6.4L6.4 22H3.3l7.3-8.3L2.8 2h6.4l4.4 5.9L18.9 2zm-1.1 18h1.7L7.1 3.9H5.3L17.8 20z"/></svg>
       @AhorraFacilES
@@ -260,7 +289,7 @@ body{background:radial-gradient(600px 400px at 15% -5%,rgba(255,210,63,.55),tran
     <p class="disclosure"><strong>Actualizado 30/12/2026</strong> · Bonos verificados antes de publicar. Algunos enlaces son de referido: tú ganas tu bono y yo puedo ganar el mío; el extra por Bizum solo aplica donde lo indico. Nunca te pediré claves, DNI ni datos bancarios.</p>
   </header>
 
-<section aria-label="Caducan el 31 de diciembre" style="margin-top:18px"><div class="card" style="text-align:left"><h2 style="margin:0 0 6px">⏳ Caducan el 31/12</h2><p class="cond" style="margin:0">Quedan 2 días: <a href="#correos-prepago"><b>Correos Prepago</b></a> · <a href="#myfin"><b>MyFin</b></a> · <a href="#myinvestor"><b>MyInvestor</b></a>. Ria está pausada por código inválido.</p></div></section>
+<section id="caducan" aria-label="Caducan el 31 de diciembre" style="margin-top:18px"><div class="card" style="text-align:left"><h2 style="margin:0 0 6px">⏳ Caducan el 31/12</h2><p class="cond" style="margin:0">Quedan 2 días: <a href="#correos-prepago"><b>Correos Prepago</b></a> · <a href="#myfin"><b>MyFin</b></a> · <a href="#myinvestor"><b>MyInvestor</b></a>. Ria está pausada por código inválido.</p></div></section>
     <div class="toolbar">
     <label class="search">
       <svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
@@ -295,7 +324,7 @@ body{background:radial-gradient(600px 400px at 15% -5%,rgba(255,210,63,.55),tran
         <p class="reward"><span class="big">Hasta 840 € brutos</span> para ti</p>
         <span class="extra">+ 30 € extra por Bizum</span>
         <p class="cond">Con <b>ingreso recurrente de 800 € o más</b> (no hace falta que sea nómina de empresa).</p>
-        <a class="cta private" href="https://x.com/AhorraFacilES" target="_blank" rel="noopener">Pedir código por X</a><a class="cta private" href="https://t.me/ahorrafaciladmin" target="_blank" rel="noopener">Pedir código por Telegram</a>
+        <a class="cta private" href="https://x.com/AhorraFacilES" target="_blank" rel="noopener">Pedir mi código por X →</a><a class="cta private" href="https://t.me/ahorrafaciladmin" target="_blank" rel="noopener">Pedir mi código por Telegram →</a>
       </article>
 
       <article id="abanca" class="card" data-amount="1200" data-nomina="1" data-cat="bancos" data-extra="1" data-name="abanca banco nomina" data-expiry="2027-01-31">
@@ -306,7 +335,7 @@ body{background:radial-gradient(600px 400px at 15% -5%,rgba(255,210,63,.55),tran
         <p class="reward"><span class="big">405 € netos</span> con nómina ≥ 1.200 €<br>o <span class="big">150 € netos</span> con nómina de 800 a 1.199 €</p>
         <span class="extra">+ 30 € extra por Bizum</span>
         <p class="cond">Domicilia tu nómina y cobra según el tramo. Campaña hasta el <b>31/01/2027</b>.</p>
-        <a class="cta private" href="https://x.com/AhorraFacilES" target="_blank" rel="noopener">Pedir código por X</a><a class="cta private" href="https://t.me/ahorrafaciladmin" target="_blank" rel="noopener">Pedir código por Telegram</a>
+        <a class="cta private" href="https://x.com/AhorraFacilES" target="_blank" rel="noopener">Pedir mi código por X →</a><a class="cta private" href="https://t.me/ahorrafaciladmin" target="_blank" rel="noopener">Pedir mi código por Telegram →</a>
       </article>
 
       <article id="unicaja" class="card" data-amount="364.56" data-nomina="1" data-cat="bancos" data-extra="1" data-name="unicaja banco nomina" data-expiry="2027-01-31">
@@ -317,7 +346,7 @@ body{background:radial-gradient(600px 400px at 15% -5%,rgba(255,210,63,.55),tran
         <p class="reward"><span class="big">Hasta 364,56 € netos</span> para ti</p>
         <span class="extra">+ 20 € extra por Bizum</span>
         <p class="cond">Abono repartido <b>en 12 meses</b>. Campaña hasta el <b>31/01/2027</b>.</p>
-        <a class="cta private" href="https://x.com/AhorraFacilES" target="_blank" rel="noopener">Pedir código por X</a><a class="cta private" href="https://t.me/ahorrafaciladmin" target="_blank" rel="noopener">Pedir código por Telegram</a>
+        <a class="cta private" href="https://x.com/AhorraFacilES" target="_blank" rel="noopener">Pedir mi código por X →</a><a class="cta private" href="https://t.me/ahorrafaciladmin" target="_blank" rel="noopener">Pedir mi código por Telegram →</a>
       </article>
 
       <article id="openbank" class="card" data-amount="95" data-nomina="1" data-cat="bancos" data-extra="1" data-name="openbank banco" data-expiry="2027-01-15">
@@ -328,7 +357,7 @@ body{background:radial-gradient(600px 400px at 15% -5%,rgba(255,210,63,.55),tran
         <p class="reward"><span class="big">70 € netos</span> de Openbank</p>
         <span class="extra">+ 25 € extra por Bizum = 95 € en total</span>
         <p class="cond">Campaña hasta el <b>15/01/2027</b>.</p>
-        <a class="cta private" href="https://x.com/AhorraFacilES" target="_blank" rel="noopener">Pedir código por X</a><a class="cta private" href="https://t.me/ahorrafaciladmin" target="_blank" rel="noopener">Pedir código por Telegram</a>
+        <a class="cta private" href="https://x.com/AhorraFacilES" target="_blank" rel="noopener">Pedir mi código por X →</a><a class="cta private" href="https://t.me/ahorrafaciladmin" target="_blank" rel="noopener">Pedir mi código por Telegram →</a>
       </article>
 
 
@@ -348,7 +377,7 @@ body{background:radial-gradient(600px 400px at 15% -5%,rgba(255,210,63,.55),tran
         <p class="reward"><span class="big">Tarjeta gratis</span> o transferencia gratis hasta 500 €</p>
         <span class="extra">+ 15 € extra por Bizum</span>
         <p class="cond">Mueve <b>250 € en 30 días</b> para desbloquear mi recompensa y tu extra.</p>
-        <a class="cta private" href="https://x.com/AhorraFacilES" target="_blank" rel="noopener">Pedir código por X</a><a class="cta private" href="https://t.me/ahorrafaciladmin" target="_blank" rel="noopener">Pedir código por Telegram</a>
+        <a class="cta private" href="https://x.com/AhorraFacilES" target="_blank" rel="noopener">Pedir mi código por X →</a><a class="cta private" href="https://t.me/ahorrafaciladmin" target="_blank" rel="noopener">Pedir mi código por Telegram →</a>
       </article>
 
       <article id="correos-prepago" class="card" data-amount="52" data-nomina="0" data-cat="apps" data-extra="1" data-name="correos prepago tarjeta recarga" data-expiry="2026-12-31" data-direct="1">
@@ -360,7 +389,7 @@ body{background:radial-gradient(600px 400px at 15% -5%,rgba(255,210,63,.55),tran
         <span class="extra">+ 5 € extra por Bizum</span>
         <p class="cond">Recarga <b>52 €</b> en tu tarjeta prepago. Hasta el <b>31/12/2026</b>.</p>
         <div class="code-row"><span class="lbl">Código</span><span class="code">JJP40</span>
-          <button type="button" class="copybtn" data-copy="JJP40">Copiar</button></div>
+          <button type="button" class="copybtn" data-copy="JJP40">Copiar código</button></div>
       </article>
 
       <article id="sumup-pay" class="card" data-amount="10" data-nomina="0" data-cat="apps" data-extra="1" data-name="sumup pay pagos tarjeta" data-direct="1">
@@ -372,8 +401,8 @@ body{background:radial-gradient(600px 400px at 15% -5%,rgba(255,210,63,.55),tran
         <span class="extra">+ 3 € extra por Bizum</span>
         <p class="cond">10 € para ti y 10 € para mí: introduce el código antes de verificar tu identidad (o en los 30 días siguientes a verificarla) y haz 3 pagos con tarjeta en establecimientos que sumen 10 € o más <strong>en total, no 10 € por pago</strong>, en 30 días. Además, cashback según comercio: SumUp anuncia hasta 5 % (su ayuda oficial indica 0,5 % general), máximo 10 € por periodo de 30 días según bases; el porcentaje exacto de cada compra se ve en la app.</p>
         <div class="code-row"><span class="lbl">Código</span><span class="code">JOSE1170</span>
-          <button type="button" class="copybtn" data-copy="JOSE1170">Copiar</button></div>
-        <a class="cta" href="https://l.get.sumup.com/CXe5/amigo" target="_blank" rel="noopener">Ir a SumUp Pay
+          <button type="button" class="copybtn" data-copy="JOSE1170">Copiar código</button></div>
+        <a class="cta" href="https://l.get.sumup.com/CXe5/amigo" target="_blank" rel="noopener">Empezar en SumUp Pay
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
       </article>
 
@@ -386,7 +415,7 @@ body{background:radial-gradient(600px 400px at 15% -5%,rgba(255,210,63,.55),tran
         <span class="extra">+ 3 € extra por Bizum</span>
         <p class="cond">Haz pagos con tarjeta de <b>más de 10 €</b>. Hasta el <b>31/12/2026</b>.</p>
         <div class="code-row"><span class="lbl">Código</span><span class="code">JO009Q46</span>
-          <button type="button" class="copybtn" data-copy="JO009Q46">Copiar</button></div>
+          <button type="button" class="copybtn" data-copy="JO009Q46">Copiar código</button></div>
       </article>
 
 
@@ -398,7 +427,7 @@ body{background:radial-gradient(600px 400px at 15% -5%,rgba(255,210,63,.55),tran
         <p class="reward"><span class="big">Bono de 2 a 7 €</span> para ti</p>
         <span class="extra">+ 5 € extra por Bizum = 7-12 € en total</span>
         <p class="cond">Cuenta nueva con mi enlace, verifica tu identidad, pide la tarjeta y haz <b>3 pagos completados en 30 días</b>, sin importe mínimo. Incluye plan <b>Better gratis 3 meses</b>: baja a Good gratuito antes de que renueve si no quieres pagarlo. No cuentan recargas, transferencias, retiradas, cripto, tarjetas regalo ni apuestas.</p>
-        <a class="cta" href="https://www.zen.com/invite/?referralCode=X317V2256C" target="_blank" rel="noopener">Ir a ZEN
+        <a class="cta" href="https://www.zen.com/invite/?referralCode=X317V2256C" target="_blank" rel="noopener">Empezar en ZEN
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
       </article>
 
@@ -411,7 +440,7 @@ body{background:radial-gradient(600px 400px at 15% -5%,rgba(255,210,63,.55),tran
         <span class="extra">+ 3 € extra por Bizum</span>
         <p class="cond">Haz una transferencia de <b>100 € o más</b> con mi código.</p>
         <div class="code-row"><span class="lbl">Código</span><span class="code">4444667</span>
-          <button type="button" class="copybtn" data-copy="4444667">Copiar</button></div>
+          <button type="button" class="copybtn" data-copy="4444667">Copiar código</button></div>
       </article>
 
       <article id="picodi" class="card" data-amount="20" data-nomina="0" data-cat="apps" data-extra="0" data-name="picodi cashback compras cupones descuentos" data-expiry="2027-03-01" data-direct="1">
@@ -421,7 +450,7 @@ body{background:radial-gradient(600px 400px at 15% -5%,rgba(255,210,63,.55),tran
         </div>
         <p class="reward"><span class="big">4 €</span> para ti</p>
         <p class="cond">Haz pedidos con cashback de <b>20 € o más</b> confirmados antes del <b>01/03/2027</b> y Picodi nos da <b>4 € a cada uno</b>. Mínimo de retiro: <b>5 €</b>.</p>
-        <a class="cta" href="https://my.picodi.com/es/refer/cb1855d4-e72e-484a-8ce4-193f71125283" target="_blank" rel="noopener">Ir a Picodi
+        <a class="cta" href="https://my.picodi.com/es/refer/cb1855d4-e72e-484a-8ce4-193f71125283" target="_blank" rel="noopener">Empezar en Picodi
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
       </article>
 
@@ -433,7 +462,7 @@ body{background:radial-gradient(600px 400px at 15% -5%,rgba(255,210,63,.55),tran
         <p class="reward"><span class="big">5 €</span> para ti</p>
         <span class="extra none">Sin extra mío por Bizum</span>
         <p class="cond">Gana al menos <b>5 € de cashback en marcas participantes en 180 días</b> y TopCashback te da <b>5 €</b>. Si llegas a <b>10 € de cashback en 180 días</b>, a mí me dan <b>10 €</b>.</p>
-        <a class="cta" href="https://www.topcashback.es/ref/Mio/?source=App-iOS-TAFPage" target="_blank" rel="noopener">Ir a TopCashback
+        <a class="cta" href="https://www.topcashback.es/ref/Mio/?source=App-iOS-TAFPage" target="_blank" rel="noopener">Empezar en TopCashback
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
       </article>
 
@@ -446,7 +475,7 @@ body{background:radial-gradient(600px 400px at 15% -5%,rgba(255,210,63,.55),tran
         <p class="reward"><span class="big">10 €</span> para ti</p>
         <span class="extra none">Sin extra mío por Bizum</span>
         <p class="cond">Acumula <b>30 € de cashback confirmado</b> con compras normales en <b>12 meses</b> y mycashbacks te da <b>10 €</b>; a mí me dan <b>5 €</b>. Otros bonos no cuentan.</p>
-        <a class="cta" href="https://mycashbacks.app.link/QmVItOge08b" target="_blank" rel="noopener">Ir a mycashbacks
+        <a class="cta" href="https://mycashbacks.app.link/QmVItOge08b" target="_blank" rel="noopener">Empezar en mycashbacks
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
       </article>
 
@@ -459,8 +488,8 @@ body{background:radial-gradient(600px 400px at 15% -5%,rgba(255,210,63,.55),tran
         <span class="extra none">Sin extra mío por Bizum</span>
         <p class="cond">Regístrate con mi código y deposita <b>20 $</b> para conseguir 5 sobres gratis. Ojo: el saldo depositado <b>no es retirable</b> y el contenido de los sobres es <b>al azar</b>: puede valer menos de lo depositado.</p>
         <div class="code-row"><span class="lbl">Código</span><span class="code">PVXXRXB9</span>
-          <button type="button" class="copybtn" data-copy="PVXXRXB9">Copiar</button></div>
-        <a class="cta" href="https://cc.link/r/PVXXRXB9" target="_blank" rel="noopener">Ir a CrownCards
+          <button type="button" class="copybtn" data-copy="PVXXRXB9">Copiar código</button></div>
+        <a class="cta" href="https://cc.link/r/PVXXRXB9" target="_blank" rel="noopener">Empezar en CrownCards
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
       </article>
 
@@ -473,7 +502,7 @@ body{background:radial-gradient(600px 400px at 15% -5%,rgba(255,210,63,.55),tran
         <p class="reward"><span class="big">13 €</span> para ti</p>
         <span class="extra">10 € de Krak + 3 € extra míos por Bizum</span>
         <p class="cond">Regístrate con mi enlace o Kraktag <b>@ahorrafaciles</b>, pide la <b>tarjeta física</b> y completa <b>5 compras con tarjeta de mínimo 10 € cada una</b>. Krak abona 10 € en un plazo de <b>14 días</b> y la bonificación debe permanecer en Krak <b>30 días</b>. Mi extra de 3 € por Bizum cuando se acredite.</p>
-        <a class="cta" href="https://krak.app/@ahorrafaciles" target="_blank" rel="noopener">Ir a Krak
+        <a class="cta" href="https://krak.app/@ahorrafaciles" target="_blank" rel="noopener">Empezar en Krak
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
       </article>
 
@@ -500,7 +529,7 @@ body{background:radial-gradient(600px 400px at 15% -5%,rgba(255,210,63,.55),tran
         <p class="reward"><span class="big">25 € brutos</span> (20,25 € netos) para ti</p>
         <span class="extra">+ 5 € extra por Bizum</span>
         <p class="cond">Cuenta nueva antes del <b>31/12/2026</b> y en <b>3 meses</b>: <b>1.000 € en efectivo</b> o invertir <b>100 €</b>.</p>
-        <a class="cta private" href="https://x.com/AhorraFacilES" target="_blank" rel="noopener">Pedir código por X</a><a class="cta private" href="https://t.me/ahorrafaciladmin" target="_blank" rel="noopener">Pedir código por Telegram</a>
+        <a class="cta private" href="https://x.com/AhorraFacilES" target="_blank" rel="noopener">Pedir mi código por X →</a><a class="cta private" href="https://t.me/ahorrafaciladmin" target="_blank" rel="noopener">Pedir mi código por Telegram →</a>
       </article>
 
 <article id="robinhood" class="card" data-amount="35" data-nomina="0" data-cat="cripto" data-extra="1" data-name="robinhood cripto bitcoin invertir">
@@ -511,7 +540,7 @@ body{background:radial-gradient(600px 400px at 15% -5%,rgba(255,210,63,.55),tran
         <p class="reward"><span class="big">30 € en criptomonedas</span> para ti</p>
         <span class="extra">+ 5 € extra por Bizum = 35 € en total</span>
         <p class="cond">Deposita solo <b>20 €</b> para empezar a operar y recibes 30 € en BTC, HYPE, SOL, ETH y EURC. El valor de la recompensa hay que mantenerlo <b>180 días</b> y puede variar: es cripto, mete solo lo que puedas permitirte. Solo 10 invitaciones.</p>
-        <a class="cta private" href="https://t.me/ahorrafaciladmin" target="_blank" rel="noopener">Pedir enlace por Telegram</a>
+        <a class="cta private" href="https://t.me/ahorrafaciladmin" target="_blank" rel="noopener">Pedir mi enlace por Telegram →</a>
       </article>
 
 
@@ -524,8 +553,8 @@ body{background:radial-gradient(600px 400px at 15% -5%,rgba(255,210,63,.55),tran
         <span class="extra">+ 5 € extra por Bizum = 35 € en total</span>
         <p class="cond">Usuario nuevo: regístrate en la app con el enlace, deposita <b>200 €</b> y opera <b>200 €</b> en 30 días. Stablecoins y operaciones web no cuentan. Cripto volátil.</p>
         <div class="code-row"><span class="lbl">Código</span><span class="code">qz2py89g</span>
-          <button type="button" class="copybtn" data-copy="qz2py89g">Copiar</button></div>
-        <a class="cta" href="https://invite.kraken.com/JDNW/jui2dlh9" target="_blank" rel="noopener">Ir a Kraken
+          <button type="button" class="copybtn" data-copy="qz2py89g">Copiar código</button></div>
+        <a class="cta" href="https://invite.kraken.com/JDNW/jui2dlh9" target="_blank" rel="noopener">Empezar en Kraken
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
       </article>
 
@@ -538,8 +567,8 @@ body{background:radial-gradient(600px 400px at 15% -5%,rgba(255,210,63,.55),tran
         <span class="extra none">Sin extra mío: la recompensa es de OKX</span>
         <p class="cond">Cupón de <b>50 €</b> con depósito ≥ 100 € y <b>100 €</b> al operar 200 €.</p>
         <div class="code-row"><span class="lbl">Código</span><span class="code">R7RELYJS</span>
-          <button type="button" class="copybtn" data-copy="R7RELYJS">Copiar</button></div>
-        <a class="cta" href="https://my.okx.com/es-es/join/R7RELYJS?utm_content=fromreferral" target="_blank" rel="noopener">Ir a OKX
+          <button type="button" class="copybtn" data-copy="R7RELYJS">Copiar código</button></div>
+        <a class="cta" href="https://my.okx.com/es-es/join/R7RELYJS?utm_content=fromreferral" target="_blank" rel="noopener">Empezar en OKX
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
       </article>
 
@@ -551,7 +580,7 @@ body{background:radial-gradient(600px 400px at 15% -5%,rgba(255,210,63,.55),tran
         <p class="reward"><span class="big">Acción de 8 a 100 €</span> para ti</p>
         <span class="extra">+ 25 % de mi recompensa por Bizum</span>
         <p class="cond">Ingreso mínimo de solo <b>1 €</b>. Hasta el <b>14/01/2027</b>.</p>
-        <a class="cta" href="https://www.trading212.com/invite/4Dx41oCEUEB" target="_blank" rel="noopener">Ir a Trading 212
+        <a class="cta" href="https://www.trading212.com/invite/4Dx41oCEUEB" target="_blank" rel="noopener">Empezar en Trading 212
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
       </article>
 
@@ -563,7 +592,7 @@ body{background:radial-gradient(600px 400px at 15% -5%,rgba(255,210,63,.55),tran
         <p class="reward"><span class="big">25 € para invertir</span> para ti</p>
         <span class="extra none">Sin extra mío: 10 € de invitación + 15 € de bienvenida</span>
         <p class="cond">Regístrate con mi enlace, confirma tu email y pulsa <b>«Me apunto al sorteo»</b> del viaje WeRoad valorado en <b>800 €</b> hasta el 13/01. Suma los <b>10 € + 15 €</b> para invertir, no retirables.</p>
-        <a class="cta" href="https://twelve.finance/i/HCA3RV6" target="_blank" rel="noopener">Ir a Twelve
+        <a class="cta" href="https://twelve.finance/i/HCA3RV6" target="_blank" rel="noopener">Empezar en Twelve
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
       </article>
 
@@ -575,7 +604,7 @@ body{background:radial-gradient(600px 400px at 15% -5%,rgba(255,210,63,.55),tran
         <p class="reward"><span class="big">20 € en Bitcoin</span> para ti</p>
         <span class="extra">+ 3 € extra por Bizum</span>
         <p class="cond">Con tu <b>primera compra de 20 € o más</b>.</p>
-        <a class="cta" href="https://coinbase.com/join/ZZFHNK6?src=ios-link" target="_blank" rel="noopener">Ir a Coinbase
+        <a class="cta" href="https://coinbase.com/join/ZZFHNK6?src=ios-link" target="_blank" rel="noopener">Empezar en Coinbase
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
       </article>
 
@@ -587,7 +616,7 @@ body{background:radial-gradient(600px 400px at 15% -5%,rgba(255,210,63,.55),tran
         <p class="reward"><span class="big">10 €</span> para ti</p>
         <span class="extra">+ 2 € extra por Bizum = 12 € en total</span>
         <p class="cond">Verifica tu cuenta y haz <b>100 € en compras básicas en Wallet</b> con tarjeta o depósito fiat. El bono en <b>B2M</b> queda bloqueado <b>30 días</b> desde el registro y la verificación, y su valor puede variar. Sin fecha de fin publicada. Cripto con riesgo: puedes perder lo invertido.</p>
-        <a class="cta" href="https://app.bit2me.com/register?prm=10R10X100N&amp;utm_medium=app&amp;utm_source=new_ref&amp;utm_campaign=10x10aon&amp;mkt_kind=referral&amp;code=SyxFUbYi7" target="_blank" rel="noopener">Ir a Bit2Me
+        <a class="cta" href="https://app.bit2me.com/register?prm=10R10X100N&amp;utm_medium=app&amp;utm_source=new_ref&amp;utm_campaign=10x10aon&amp;mkt_kind=referral&amp;code=SyxFUbYi7" target="_blank" rel="noopener">Empezar en Bit2Me
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
       </article>
 
@@ -601,7 +630,7 @@ body{background:radial-gradient(600px 400px at 15% -5%,rgba(255,210,63,.55),tran
         <span class="extra">+ 2 € extra por Bizum</span>
         <p class="cond">Haz <b>50 USD en transacciones en 30 días</b>.</p>
         <div class="code-row"><span class="lbl">Código</span><span class="code">5W9Z8V</span>
-          <button type="button" class="copybtn" data-copy="5W9Z8V">Copiar</button></div>
+          <button type="button" class="copybtn" data-copy="5W9Z8V">Copiar código</button></div>
       </article>
 
       <article id="quantfury" class="card" data-amount="50" data-nomina="0" data-cat="cripto" data-extra="0" data-name="quantfury accion cripto gratis invertir" data-direct="1">
@@ -609,8 +638,8 @@ body{background:radial-gradient(600px 400px at 15% -5%,rgba(255,210,63,.55),tran
         <p class="reward"><span class="big">Acción o cripto de 3 a 250 $</span> para ti</p>
         <span class="extra none">Sin extra mío por Bizum</span>
         <p class="cond">Regístrate con mi código, financia tu cuenta con <b>50 €</b> y reclama tu recompensa aleatoria. Retirable tras <b>90 días</b>; no retires antes o la pierdes. Valor variable, trading con riesgo.</p>
-        <div class="code-row"><span class="lbl">Código</span><span class="code">G1DKTSTB</span><button type="button" class="copybtn" data-copy="G1DKTSTB">Copiar</button></div>
-        <a class="cta" href="https://onelink.to/quantfury-es" target="_blank" rel="noopener">Ir a Quantfury</a>
+        <div class="code-row"><span class="lbl">Código</span><span class="code">G1DKTSTB</span><button type="button" class="copybtn" data-copy="G1DKTSTB">Copiar código</button></div>
+        <a class="cta" href="https://onelink.to/quantfury-es" target="_blank" rel="noopener">Empezar en Quantfury</a>
       </article>
 
       <article id="pump-fun" class="card" data-amount="20" data-nomina="0" data-cat="cripto" data-extra="1" data-name="pump fun pumpfun memecoin cripto bono">
@@ -621,7 +650,7 @@ body{background:radial-gradient(600px 400px at 15% -5%,rgba(255,210,63,.55),tran
         <p class="reward"><span class="big">Bono match según tu app</span> para ti</p>
         <span class="extra">+ 15 € extra por Bizum si el match es de 35 $ · + 20 € si es de 50 $</span>
         <p class="cond">Pídeme el código por privado antes de tu primer ingreso. El importe del match lo marca la oferta de tu app (<b>35 $ o 50 $</b> en los casos vistos, no garantizado) y hay que operar <b>5 días distintos en una ventana de 10 días</b>. Memecoins con mucho riesgo: puedes perder lo invertido.</p>
-        <a class="cta private" href="https://x.com/AhorraFacilES" target="_blank" rel="noopener">Pedir código por X</a><a class="cta private" href="https://t.me/ahorrafaciladmin" target="_blank" rel="noopener">Pedir código por Telegram</a>
+        <a class="cta private" href="https://x.com/AhorraFacilES" target="_blank" rel="noopener">Pedir mi código por X →</a><a class="cta private" href="https://t.me/ahorrafaciladmin" target="_blank" rel="noopener">Pedir mi código por Telegram →</a>
       </article>
 
     </div>
@@ -658,7 +687,7 @@ body{background:radial-gradient(600px 400px at 15% -5%,rgba(255,210,63,.55),tran
       function done(){
         btn.textContent='¡Copiado!'; btn.classList.add('done');
         showToast('Código '+code+' copiado');
-        setTimeout(function(){btn.textContent='Copiar';btn.classList.remove('done')},2200);
+        setTimeout(function(){btn.textContent='Copiar código';btn.classList.remove('done')},2200);
       }
       if(navigator.clipboard&&navigator.clipboard.writeText){
         navigator.clipboard.writeText(code).then(done,function(){fallback()});
